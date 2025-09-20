@@ -1,0 +1,9 @@
+project_id,project_name,target_amount,deadline,current_amount,category
+10000001,Smart Garden Kit,50000.00,2025-12-31,0.00,Technology
+10000002,Recycled Art Gallery,25000.00,2025-11-20,0.00,Art
+10000003,Community Herb Garden,15000.00,2026-01-15,0.00,Environment
+10000004,AI-Powered Chess Set,75000.00,2026-02-28,0.00,Technology
+10000005,Handmade Ceramic Collection,30000.00,2025-12-10,0.00,Art
+10000006,Ocean Cleanup Drone,100000.00,2026-03-31,0.00,Environment
+10000007,VR Storytelling Platform,60000.00,2026-01-20,0.00,Technology
+10000008,Local Farmer's Market Fund,20000.00,2025-12-25,0.00,Environment

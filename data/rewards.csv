@@ -1,0 +1,18 @@
+reward_id,reward_name,min_pledge,quota,project_id
+1,Early Bird Special,500.00,100,10000001
+2,Standard Kit,1000.00,500,10000001
+3,Deluxe Kit,2500.00,50,10000001
+4,Digital Art Print,250.00,500,10000002
+5,Signed Art Piece,5000.00,10,10000002
+6,Seed Pack,150.00,200,10000003
+7,Herb Garden Guide,500.00,100,10000003
+8,AI Chess E-book,750.00,1000,10000004
+9,Standard Chess Set,5000.00,100,10000004
+10,Full Ceramic Set,1000.00,50,10000005
+11,Signed Ceramic Piece,2500.00,10,10000005
+12,Ocean Cleanup Sticker,100.00,1000,10000006
+13,Thank You Video,500.00,500,10000006
+14,VR Story Demo,500.00,200,10000007
+15,Full Access Pass,2000.00,100,10000007
+16,Market Supporter,100.00,100,10000008
+17,Local Produce Box,500.00,50,10000008
